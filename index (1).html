@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>KAC TV Music Distribution</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background:#0b0b0b; color:#fff; }
+    header { background:#ff004f; padding:20px; text-align:center; }
+    section { padding:20px; }
+    h2 { margin-top:30px; }
+    .card { background:#1a1a1a; padding:15px; margin:15px 0; border-radius:8px; }
+    .song {
+      display:flex; justify-content:space-between; align-items:center;
+      padding:10px; border-bottom:1px solid #333;
+    }
+    .song:last-child { border-bottom:none; }
+    button {
+      background:#ff004f; border:none; padding:8px 16px;
+      color:white; font-size:14px; border-radius:6px;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      border-radius: 5px;
+      border: none;
+      margin-top: 6px;
+    }
+    footer { text-align:center; padding:15px; background:#111; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>KAC TV Music Distribution</h1>
+  <p>Trending • Upload • Discover — 100% Free</p>
+</header>
+
+<section>
+
+  <div class="card">
+    <h2>🔥 Top 5 Songs of the Day</h2>
+
+    <div class="song"><span>1. Fire Vibes – Jay Afro</span><button>Play</button></div>
+    <div class="song"><span>2. Katonda Love – Sarah Praise</span><button>Play</button></div>
+    <div class="song"><span>3. Street Energy – Young Flex</span><button>Play</button></div>
+    <div class="song"><span>4. Mama Africa – Kato Beats</span><button>Play</button></div>
+    <div class="song"><span>5. Night Move – DJ Blaze</span><button>Play</button></div>
+  </div>
+
+  <div class="card">
+    <h2>📈 Trending This Week</h2>
+
+    <div class="song"><span>Freedom Sound – Afro King</span></div>
+    <div class="song"><span>Jerusalema Touch – Grace Voice</span></div>
+    <div class="song"><span>City Love – Luca Young</span></div>
+    <div class="song"><span>Dance All Night – Queen Jay</span></div>
+  </div>
+
+  <div class="card">
+    <h2>🎤 Submit Your Music</h2>
+    <p>Send your song to KAC TV for review and promotion.</p>
+
+    <form>
+      <label>Artist Name</label>
+      <input type="text" placeholder="Your name" required>
+
+      <label>Song Title</label>
+      <input type="text" placeholder="Song title" required>
+
+      <label>Genre</label>
+      <select>
+        <option>Afrobeats</option>
+        <option>Hip Hop</option>
+        <option>Gospel</option>
+        <option>Dancehall</option>
+        <option>Other</option>
+      </select>
+
+      <label>Upload Song (MP3)</label>
+      <input type="file" accept=".mp3">
+
+      <br><br>
+      <button type="submit">Submit Song (Demo)</button>
+    </form>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2025 KAC TV | Music For Africa</p>
+</footer>
+
+</body>
+</html>
